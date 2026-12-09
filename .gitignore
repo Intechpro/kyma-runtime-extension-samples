@@ -30,3 +30,10 @@ grpc-python/__pycache__/orders_pb2.cpython-38.pyc
 .vscode
 
 cap-orders-service/*/chart
+
+# Variáveis de ambiente (nunca commitar)
+.env
+.env.*
+!.env.example
+!.env.exemple
+!.env.vault
